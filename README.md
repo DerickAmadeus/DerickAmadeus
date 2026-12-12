@@ -8,7 +8,7 @@
 
 ###
 
-<p align="left">- I'm currently learning Data Science and Backend Web Developement<br>- Indie story games enjoyer<br>- Current Goals : Reboisasi Github </p>
+<p align="left">- I'm currently learning Data Science, Web Development, and Mobile App Development <br>- Indie story games enjoyer<br>- Current Goals : Reboisasi Github </p>
 
 ###
 
